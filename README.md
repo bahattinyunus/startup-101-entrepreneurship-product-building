@@ -1,8 +1,5 @@
 # 🚀 Startup 101: Girişimciliğin ve Ürün İnşasının Temelleri
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > "İnsanların istediği bir şey yapın."
 > **— Paul Graham, Y Combinator Kurucu Ortağı**
 
